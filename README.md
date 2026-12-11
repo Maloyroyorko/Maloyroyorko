@@ -1,6 +1,6 @@
 # 🛡️ Maloy Roy Orko
 
-### Security Researcher · Penetration Tester · Bug Hunter · Ethical Hacker · CTF Player
+      ### Security Researcher · Penetration Tester · Bug Hunter · Ethical Hacker · CTF Player
 
 <p align="center">
   <a href="mailto:maloyroyorkooo@gmail.com">
