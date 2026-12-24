@@ -1,4 +1,4 @@
-<center># 🛡️ Maloy Roy Orko</center>
+🛡️ Maloy Roy Orko
 
 ### Security Researcher · Penetration Tester · Bug Hunter · Ethical Hacker · CTF Player
 
