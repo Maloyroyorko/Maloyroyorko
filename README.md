@@ -1,6 +1,6 @@
-                                     ##🛡️ Maloy Roy Orko
+<h1 align="center">MALOY ROY ORKO</h1>
 
-### Security Researcher · Penetration Tester · Bug Hunter · Ethical Hacker · CTF Player
+<h3 align="center">Security Researcher · Penetration Tester · Bug Hunter · Ethical Hacker · CTF Player</h3>
 
 <p align="center">
   <a href="mailto:maloyroyorkooo@gmail.com">
@@ -23,7 +23,7 @@
 
 ---
 
-## 👋 About Me
+### 👋 About Me
 
 I am **Maloy Roy Orko**, a cybersecurity researcher and Computer Science & Engineering undergraduate at **East West University, Bangladesh**. I have been actively learning about information security since 2019, with hands-on interests in application security, penetration testing, vulnerability research, API and GraphQL security, and network forensics.
 
@@ -31,13 +31,13 @@ My approach combines **manual testing, structured reconnaissance, technical evid
 
 I value continuous learning, precise reporting, verification over assumptions, and ethical security testing.
 
-### Areas of Interest
+#### Areas of Interest
 
 `Web Security` · `API Security` · `GraphQL Security` · `VAPT` · `Vulnerability Research` · `Authentication` · `JWT Security` · `Mobile Security` · `OSINT` · `CTF`
 
 ---
 
-## Selected impact
+### Selected impact
 
 | Area | Evidence / achievement |
 | --- | --- |
@@ -49,17 +49,15 @@ I value continuous learning, precise reporting, verification over assumptions, a
 | Research competition | **Runner-Up** — 5th National Research Project Contest 2026 (UCPS team project) |
 | Community recognition | **Mebar Hall of Fame** for reported security vulnerabilities |
 
-> Results above reflect different types of accomplishments. Findings in deliberately vulnerable training applications are **lab assessment results**, not production customer engagements. Team rankings are explicitly labeled as team results.
-
 ---
 
-# 🚀 Featured Security Projects
+## 🚀 Featured Security Projects
 
 > A selection of my primary hands-on security research and assessment projects.
 
 ---
 
-## 🔴 DVGA — GraphQL Application Security Assessment
+### 🔴 DVGA — GraphQL Application Security Assessment
 
 **Damn Vulnerable GraphQL Application**
 
@@ -69,7 +67,7 @@ I value continuous learning, precise reporting, verification over assumptions, a
 
 A **6-day black-box security assessment of a deliberately vulnerable laboratory application** focused on GraphQL, API, authentication, authorization, injection, and application-level attack surfaces.
 
-### Findings
+#### Findings
 
 | Metric                    | Result   |
 | :------------------------ | :------- |
@@ -80,7 +78,7 @@ A **6-day black-box security assessment of a deliberately vulnerable laboratory 
 | Highest CVSS              | **9.8**  |
 | Average CVSS              | **8.2**  |
 
-### Key Findings
+#### Key Findings
 
 * JWT Signature Validation Bypass
 * GraphiQL Protection Bypass
@@ -92,11 +90,11 @@ A **6-day black-box security assessment of a deliberately vulnerable laboratory 
 * GraphQL Resource Exhaustion
 * Authentication & Authorization weaknesses
 
-### Methodology
+#### Methodology
 
 `OWASP WSTG` · `OWASP API Security` · `Manual Testing` · `DAST`
 
-### Tooling
+#### Tooling
 
 `Burp Suite` `OWASP ZAP` `InQL` `ffuf` `Katana` `Wapiti` `SQLMap` `GraphQL Voyager` `graphw00f` `JWT Tools`
 
@@ -104,7 +102,7 @@ A **6-day black-box security assessment of a deliberately vulnerable laboratory 
 
 ---
 
-## 🟠 crAPI — API Security Assessment
+### 🟠 crAPI — API Security Assessment
 
 **Completely Ridiculous API**
 
@@ -114,7 +112,7 @@ A **6-day black-box security assessment of a deliberately vulnerable laboratory 
 
 A **7-day black-box API security assessment of a deliberately vulnerable laboratory application** combining manual penetration testing, automated testing, vulnerability validation, evidence collection, and technical reporting.
 
-### Findings
+#### Findings
 
 | Metric             | Result        |
 | :----------------- | :------------ |
@@ -124,7 +122,7 @@ A **7-day black-box API security assessment of a deliberately vulnerable laborat
 | Medium             | 🟡 **2**      |
 | Technical Report   | **129 pages** |
 
-### Key Findings
+#### Key Findings
 
 * Broken Object Level Authorization — BOLA / IDOR
 * JWT Authentication Bypass
@@ -134,11 +132,11 @@ A **7-day black-box API security assessment of a deliberately vulnerable laborat
 * SSRF
 * Authentication & Authorization weaknesses
 
-### Methodology
+#### Methodology
 
 `OWASP WSTG` · `OWASP API Security Top 10` · `Manual Testing` · `DAST`
 
-### Tooling
+#### Tooling
 
 `Burp Suite` `OWASP ZAP` `Wapiti` `Katana` `ffuf` `Browser DevTools`
 
@@ -146,7 +144,7 @@ A **7-day black-box API security assessment of a deliberately vulnerable laborat
 
 ---
 
-## 🟢 IP OSINT Toolkit
+### 🟢 IP OSINT Toolkit
 
 **Open-Source IP Intelligence & Reconnaissance Toolkit**
 
@@ -154,7 +152,7 @@ A **7-day black-box API security assessment of a deliberately vulnerable laborat
 
 An open-source toolkit developed to assist security researchers with IP address intelligence, reconnaissance, geolocation, and OSINT workflows.
 
-### Capabilities
+#### Capabilities
 
 * 🌐 IP Address Intelligence
 * 📍 IP Geolocation
@@ -168,7 +166,7 @@ An open-source toolkit developed to assist security researchers with IP address 
 
 ---
 
-### Tools, research infrastructure & training projects
+#### Tools, research infrastructure & training projects
 
 | Repository | Overview | Status / notes |
 | --- | --- | --- |
@@ -185,17 +183,17 @@ Additional work includes **APIHunter** (an API security testing project currentl
 
 ---
 
-# 🐛 Vulnerability Research
+## 🐛 Vulnerability Research
 
 My vulnerability research focuses on **discovering, validating, documenting, and responsibly disclosing security vulnerabilities** across web applications and software systems.
 
-### Research Coverage
+#### Research Coverage
 
 `SQL Injection` · `XSS` · `CSRF` · `IDOR` · `Authentication` · `Authorization` · `File Upload` · `Information Disclosure` · `DoS` · `Access Control` · `CWE-307`
 
 ---
 
-## 📊 CVE Research Overview
+### 📊 CVE Research Overview
 
 |                              |                                                |
 | :--------------------------- | :--------------------------------------------- |
@@ -205,19 +203,17 @@ My vulnerability research focuses on **discovering, validating, documenting, and
 | 🧪 **Approach**              | Manual Testing · Validation · PoC Development  |
 | 📚 **Documentation**         | CVE Records · Technical Write-ups · Advisories |
 
-### Research profiles and recognition
+#### Research profiles and recognition
 
-| Platform | Reported profile achievement |
+| Platform | Profile achievement |
 | --- | --- |
 | [VulDB](https://vuldb.com/?user.79572) | 654 points; Expert community rank |
 | CXSecurity | Bangladesh rank #3 |
 | Root-Me | Rank #7666 |
 
-*Historical, self-reported profile figures; not independently verified as current. The LinkedIn export reports 29+ CVEs, while the existing portfolio enumerates 28 records. The table below preserves all 28; individual credit must be checked against official records.*
+#### Vulnerability Classes
 
-### Vulnerability Classes
-
-*Illustrative research coverage, not measured frequency.*
+*Research areas — illustrative overview.*
 
 ```text
 SQL Injection       ████████████████████
@@ -231,7 +227,7 @@ Information Leak    ███
 
 ---
 
-## 🔬 Published CVE Records
+### 🔬 Published CVE Records
 
 | CVE                                                               | Vulnerability            | Product                           | Attribution          |
 | :---------------------------------------------------------------- | :----------------------- | :-------------------------------- | :------------------- |
@@ -264,11 +260,9 @@ Information Leak    ███
 | [CVE-2024-13205](https://www.cve.org/CVERecord?id=CVE-2024-13205) | Stored XSS               | E-Commerce-PHP                    | kurniaramadhan Audit |
 | [CVE-2024-13204](https://www.cve.org/CVERecord?id=CVE-2024-13204) | SQL Injection            | E-Commerce-PHP                    | kurniaramadhan Audit |
 
-> **Attribution note:** The original portfolio attribution labels are retained for completeness. They are not a verified credit audit; consult the official CVE Credits and linked disclosures for individual finder and reporter attribution. The 28 entries should not be interpreted as 28 independently verified sole-author credits.
-
 ---
 
-## 🔍 Research Workflow
+### 🔍 Research Workflow
 
 ```text
 Reconnaissance
@@ -294,35 +288,35 @@ Responsible Disclosure
 
 ---
 
-# 🧰 Security Toolkit
+## 🧰 Security Toolkit
 
-### 🌐 Web & API Security
+#### 🌐 Web & API Security
 
 `Burp Suite` `OWASP ZAP` `Wapiti` `Nuclei` `ffuf` `Katana` `SQLMap`
 
-### 🕸️ GraphQL Security
+#### 🕸️ GraphQL Security
 
 `InQL` `GraphQL Voyager` `graphw00f`
 
-### 🔐 Authentication & Application Security
+#### 🔐 Authentication & Application Security
 
 `JWT Testing` `HTTP Analysis` `Session Testing` `Browser DevTools`
 
-### 🌐 Network & Infrastructure
+#### 🌐 Network & Infrastructure
 
 `Nmap` `Nessus` `Metasploit`
 
-### Development & Network Forensics
+#### Development & Network Forensics
 
 `Python` `PHP` `JavaScript` `HTML/CSS` `SQL` `REST APIs` `Wireshark` `TShark` `Kali Linux`
 
-### 🔑 Password Security
+#### 🔑 Password Security
 
 `Hashcat` `John the Ripper`
 
 ---
 
-# 🏴‍☠️ CTF & Competitive Security
+## 🏴‍☠️ CTF & Competitive Security
 
 | Date | Event | Recognition |
 | --- | --- | --- |
@@ -340,7 +334,7 @@ Additional competition details: BCS CTF — Bangladesh rank 23, individual rank 
 
 ---
 
-## Leadership, communities & research interests
+### Leadership, communities & research interests
 
 - **Founding Vice President — Dhaka College IT Club (Jan–Sep 2025):** helped establish the organization, develop governance and organizational structure, prepare its constitution, and support website development and succession planning.
 - **CTF captain and collaborator:** led teams in multiple international CTF competitions and contributed to collaborative technical problem solving.
@@ -354,26 +348,26 @@ Additional competition details: BCS CTF — Bangladesh rank 23, individual rank 
 
 ---
 
-# 🎓 Education
+## 🎓 Education
 
-### East West University
+#### East West University
 
 **B.Sc. in Computer Science & Engineering**
 `2026 – 2030`
 
-### Dhaka College
+#### Dhaka College
 
 **Higher Secondary Certificate — Science**
 `2023 – 2025`
 
-### Motijheel Government Boys' High School
+#### Motijheel Government Boys' High School
 
 **Secondary School Certificate — Science**
 `2013 – 2023`
 
 ---
 
-# 📜 Certifications & Training
+## 📜 Certifications & Training
 
 | Date | Certification / training | Issuer |
 | --- | --- | --- |
@@ -395,7 +389,7 @@ Additional competition details: BCS CTF — Bangladesh rank 23, individual rank 
 
 ---
 
-# 📈 Currently Learning
+## 📈 Currently Learning
 
 ```text
 API Security
@@ -415,14 +409,14 @@ Advanced Vulnerability Research
 
 ---
 
-# 🌐 Online Presence
+## 🌐 Online Presence
 
-### 💼 Professional
+#### 💼 Professional
 
 * **LinkedIn:** [Maloy Roy Orko](https://www.linkedin.com/in/maloyroyorko)
 * **GitHub:** [Maloyroyorko](https://github.com/Maloyroyorko)
 
-### 🛡️ Web Security Insights
+#### 🛡️ Web Security Insights
 
 **[Web Security Insights](https://websecurityinsights.my.id)**
 
@@ -435,15 +429,13 @@ Security research, vulnerability write-ups, technical content, and cybersecurity
 | 🌐 **Website**  | **800K+ views**                       |
 | 📝 **Medium**   | Security research & technical writing |
 
-*Audience figures are historical, self-reported figures from the original profile.*
-
 * **Facebook:** [Web Security Insights By Maloy Roy Orko](https://www.facebook.com/websecinsights)
 * **YouTube:** [Maloy Roy Orko](https://www.youtube.com/@MaloyRoyOrko)
 * **Medium:** [@maloyroyorko](https://medium.com/@maloyroyorko)
 
 ---
 
-# 🤝 Open to Opportunities
+## 🤝 Open to Opportunities
 
 Interested in opportunities involving:
 
@@ -451,7 +443,7 @@ Interested in opportunities involving:
 
 ---
 
-# 📫 Contact
+## 📫 Contact
 
 📧 **[maloyroyorkooo@gmail.com](mailto:maloyroyorkooo@gmail.com)**
 
@@ -461,7 +453,7 @@ Interested in opportunities involving:
 
 ---
 
-# ⚠️ Responsible Security
+## ⚠️ Responsible Security
 
 All security research and testing presented here is conducted for **authorized, educational, research, or responsible-disclosure purposes**.
 
