@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <b>Web Security · Vulnerability Research · Offensive Security · Application Security</b>
+  <b> Web Security · Vulnerability Research · Offensive Security · Application Security</b>
 </p>
 
 ---
